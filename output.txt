@@ -1,0 +1,5 @@
+Header: M10039.1 Human alpha-type insulin gene and 5' flanking polymorphic region
+Length: 3943 bp
+Composition -> A: 628 (15.93%), T: 622 (15.77%), G: 1825 (46.28%), C: 868 (22.01%)
+GC Content: 68.30%
+--------------------------------------------------
